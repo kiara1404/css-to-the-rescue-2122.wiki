@@ -1,5 +1,4 @@
-# Week 1
-
+# Donderdag 11-2
 ### Eindopdracht
 De opdracht voor dit vak is om een keuze te maken uit vier verschillende opdrachten en om met alleen CSS die opdracht uit te voeren. 
 De verschillende keuzes zijn:
