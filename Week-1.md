@@ -1,4 +1,4 @@
-# Donderdag 11-2
+# Donderdag 10-2
 ### Eindopdracht
 De opdracht voor dit vak is om een keuze te maken uit vier verschillende opdrachten en om met alleen CSS die opdracht uit te voeren. 
 De verschillende keuzes zijn:
@@ -15,3 +15,14 @@ Ik ben wel bekend met de basics van CSS, ik kan aardig een website stijlen maar 
 
 #### Inspiratie
 ![](https://github.com/kiara1404/css-to-the-rescue-2122/blob/main/Screenshot%202022-02-10%20at%2015.09.07.png?raw=true)
+
+# Vrijdag 11-2
+Ik heb om 11 uur met mijn groepje een gesprek met Vasillus gehad. Ik heb hierin verteld wat mijn plan is en hoe ik dit wil uitpakken. Ik heb een paar snelle schetsen gemaakt:
+
+![](https://github.com/kiara1404/css-to-the-rescue-2122/blob/main/wiki/schets-1.JPG?raw=true)
+![](https://github.com/kiara1404/css-to-the-rescue-2122/blob/main/wiki/schets-2.JPG?raw=true)
+![](https://github.com/kiara1404/css-to-the-rescue-2122/blob/main/wiki/schets-3.JPG?raw=true)
+
+Ik wil een foto als background-image gebruiken en dan met verschillende vormen eroverheen. Met blend modes en filters kan ik dan ongeveer dezelfde effecten krijgen als op de poster.
+
+
