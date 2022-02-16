@@ -41,4 +41,4 @@ Ik wilde in eerste instantie het logo m.b.v. een knop en animatie naar de hoek l
 Ik heb nu een andere aanpak, ik wil het logo standaard linksboven in de hoek met een shape op de achterkant. ( Zie hieronder )
 ![](https://github.com/kiara1404/css-to-the-rescue-2122/blob/main/wiki/Screenshot%202022-02-16%20at%2012.47.55.png?raw=true)
 
-Het probleem hierbij is dat toen ik `position: fixed` op de header wilde zetten, de blendmode van de shape erachter verdween.
+Het probleem hierbij is dat toen ik `position: fixed` op de header wilde zetten, de blendmode van de shape erachter verdween. Ook heb ik het probleem dat de vormpjes meeschalen met de h1, en elke keer op een andere plek zitten of de grootte weer anders is. Ze zijn ook nog neit responsive
