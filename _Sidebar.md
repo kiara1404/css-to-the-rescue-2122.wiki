@@ -6,3 +6,5 @@
 ####   Week 2    
 * ##### [Woensdag 16-2](https://github.com/kiara1404/css-to-the-rescue-2122/wiki/Week-2#woensdag-16-februari-2022) 
 ####   Week 3     
+* #### [Woensdag 2-3]()    
+* #### [Donderdag 3-3]()     
