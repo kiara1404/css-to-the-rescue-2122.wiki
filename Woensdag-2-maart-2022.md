@@ -38,3 +38,9 @@ main section > dl::before{
 ## Wat kan anders?
 Ik vind het leuk dat de menu items tevoorschijn komen wanneer er gehoverd wordt maar misschien is het een beter idee om dit met click event te doen. Ik heb een beetje op Google gezocht hoe ik dit alleen met CSS zou kunnen doen en dit is mogelijk met de ['checkbox hack'](https://css-tricks.com/the-checkbox-hack/). Dit is voor mij ook wel weer een extra uitdaging omdat ik dit nog nooit gedaan heb, ik ben ook van plan om dit te gaan proberen. Ik denk dat het mijn ontwerp naar een hoger niveau zou tillen.
 Eerst ga ik mij focussen op de styling van de menu items.
+
+
+### Plaatsing menu items
+Ik ben een beetje aan het spelen hoe ik een leuk alternatief voor de cirkel kan vinden voor de tekst. Ik vind onderstaand wel grappig maar de tekst overlapt elkaar helaas.
+![](https://github.com/kiara1404/css-to-the-rescue-2122/blob/main/wiki/Screenshot%202022-03-02%20at%2014.28.56.png?raw=true)
+![](https://github.com/kiara1404/css-to-the-rescue-2122/blob/main/wiki/Screenshot%202022-03-02%20at%2014.29.00.png?raw=true)
