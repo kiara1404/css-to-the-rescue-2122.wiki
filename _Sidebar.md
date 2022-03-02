@@ -5,7 +5,7 @@
 * ##### [Vrijdag 11-2](https://github.com/kiara1404/css-to-the-rescue-2122/wiki/Week-1#vrijdag-11-2)
 ####   Week 2    
 * ##### [Woensdag 16-2](https://github.com/kiara1404/css-to-the-rescue-2122/wiki/Week-2#woensdag-16-februari-2022) 
-* ##### [Vrijdag 18-2]()
+* ##### [Vrijdag 18-2](https://github.com/kiara1404/css-to-the-rescue-2122/wiki/Vrijdag-18-2)
 ####   Week 3     
 * ##### [Woensdag 2-3](https://github.com/kiara1404/css-to-the-rescue-2122/wiki/Woensdag-2-maart-2022)    
 * ##### [Donderdag 3-3]()     
