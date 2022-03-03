@@ -1,6 +1,7 @@
 Vandaag heb ik mij bezig gehouden met de responsiveness van mijn applicatie. Ik heb verschillende media queries toegevoegd wat ervoor zorgt dat voor verschillende devices mijn app nog steeds goed eruit ziet. Dit lijkt voor menig developer waarschijnlijk easy peasy maar ik wil heb mij bezig gehouden met alle kleine details wat ervoor zorgde dat ik hier zeker een aantal uren zoet mee was.
 
-Ook heb ik animaties aan de hover stat toegevoegd. Per format zijn er verschillende animaties.
+Ook heb ik animaties aan de hover stat toegevoegd. Per format zijn er verschillende animaties. Hieronder zie je hoe de animatie eruit ziet op desktop:
+![](https://github.com/kiara1404/css-to-the-rescue-2122/blob/main/wiki/screencap_css.gif?raw=true)
 
 ```css
 /* RESPONSIVE */
