@@ -11,3 +11,5 @@ section input[type='radio']:checked{
     opacity: 0;
 }
 ```
+
+Mijn uitdaging is nu om ervoor te zorgen dat ik zonder classes het goede element kan aanspreken en aan de radio button kan linken.
