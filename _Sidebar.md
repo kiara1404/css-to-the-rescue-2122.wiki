@@ -10,4 +10,4 @@
 * ##### [Woensdag 2-3](https://github.com/kiara1404/css-to-the-rescue-2122/wiki/Woensdag-2-maart-2022)    
 * ##### [Donderdag 3-3](https://github.com/kiara1404/css-to-the-rescue-2122/wiki/Donderdag-3-maart)    
 * ##### [Vrijdag 4-3](https://github.com/kiara1404/css-to-the-rescue-2122/wiki/Vrijdag-4-2) 
-* [Laatste loodjes]()
+* [Laatste loodjes](https://github.com/kiara1404/css-to-the-rescue-2122/wiki/Laatste-loodjes)
