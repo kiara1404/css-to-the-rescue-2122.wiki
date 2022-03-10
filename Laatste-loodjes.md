@@ -49,3 +49,22 @@ section input[type='radio']:checked + dl {
 ```
 
 Nu is het alleen nog een kwestie van weer de animaties toevoegen en de radiobutton niet meer zichtbaar maken en dit onderdeel is alweer gelukt!
+
+### Print Style Sheet
+Ik heb vandaag ook een print style sheet gemaakt. Dit was vrij lastig. Er gebeurde eerst echt helemaal niks, er waren geen vormpjes, kleuren of foto's. Toen kwam ik erachter  dat ik `Background graphics` uit had staan. 
+![]() // foto hier zonder graphics
+1[]() // foto hier met graphics
+
+Ik wist voor de rest ook niet hoe de print style sheet in zijn werking ging. Zoals je hierboven kan zien, is het een grote chaos. Later kwam ik er dus achter dat de default print style sheet eigenlijk zoveel mogelijk jouw web styling probeert na te doen.     
+Aangezien ik elementen heb verborgen, werd dit natuurlijk een chaotisch zooitje. Ik ben toen begonnen om de geometrische shapes die ik gemaakt had voor de achtergrond, weg te halen door `display: none` te gebruiken.
+
+Daarna liep ik tegen het probleem aan dat het logo op elke pagina stond. Dit wil ik helemaal niet! Ik vroeg toen hulp aan Vasilis en die suggereerde dat het kan komen doordat het logo misschien `position: fixed` heeft. Dat was inderdaad het probleem.
+Ook kwam ik erachter dat niet alle menu items zichtbaar waren doordat in mijn styling de `main` container een `overflow: hidden` heeft, dit kan de print style sheet dus overnemen. Alleen wil ik dit natuurlijk niet. 
+hieronder de uiteindelijk code voor de print stylesheet met daaronder het eindresultaat!
+
+```css
+
+```
+
+![]() met graphic
+![]() zonder graphic
