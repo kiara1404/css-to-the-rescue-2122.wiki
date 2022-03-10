@@ -53,7 +53,7 @@ Nu is het alleen nog een kwestie van weer de animaties toevoegen en de radiobutt
 ### Print Style Sheet
 Ik heb vandaag ook een print style sheet gemaakt. Dit was vrij lastig. Er gebeurde eerst echt helemaal niks, er waren geen vormpjes, kleuren of foto's. Toen kwam ik erachter  dat ik `Background graphics` uit had staan.    
 ![](https://github.com/kiara1404/css-to-the-rescue-2122/blob/main/img/Screenshot%202022-03-10%20at%2013.27.54.png?raw=true) 
-1[](https://github.com/kiara1404/css-to-the-rescue-2122/blob/main/img/Screenshot%202022-03-10%20at%2013.28.04.png?raw=true) // foto hier met graphics
+![](https://github.com/kiara1404/css-to-the-rescue-2122/blob/main/img/Screenshot%202022-03-10%20at%2013.28.04.png?raw=true) 
 
 Ik wist voor de rest ook niet hoe de print style sheet in zijn werking ging. Zoals je hierboven kan zien, is het een grote chaos. Later kwam ik er dus achter dat de default print style sheet eigenlijk zoveel mogelijk jouw web styling probeert na te doen.     
 Aangezien ik elementen heb verborgen, werd dit natuurlijk een chaotisch zooitje. Ik ben toen begonnen om de geometrische shapes die ik gemaakt had voor de achtergrond, weg te halen door `display: none` te gebruiken.
