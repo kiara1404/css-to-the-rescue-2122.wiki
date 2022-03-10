@@ -13,3 +13,11 @@ section input[type='radio']:checked{
 ```
 
 Mijn uitdaging is nu om ervoor te zorgen dat ik zonder classes het goede element kan aanspreken en aan de radio button kan linken.
+
+Ik bedacht mij opeens dat de input in de HTML helemaal niet op dezelfde plek als het label hoeft te staan, door dit aan te passen en de goede selector te gebruiken, kwam opeens de geselecteerde menu item eruit.
+```css
+section input[type='radio']:checked + dl {
+    opacity: 1;
+    display: block;
+}
+```
