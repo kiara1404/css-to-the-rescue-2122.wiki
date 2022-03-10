@@ -48,4 +48,4 @@ section input[type='radio']:checked + dl {
 }
 ```
 
-Nu is het alleen nog een kwestie van weer de animaties toevoegen en dit onderdeel is alweer gelukt!
+Nu is het alleen nog een kwestie van weer de animaties toevoegen en de radiobutton niet meer zichtbaar maken en dit onderdeel is alweer gelukt!
