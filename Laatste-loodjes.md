@@ -47,3 +47,5 @@ section input[type='radio']:checked + dl {
     display: block;
 }
 ```
+
+Nu is het alleen nog een kwestie van weer de animaties toevoegen en dit onderdeel is alweer gelukt!
