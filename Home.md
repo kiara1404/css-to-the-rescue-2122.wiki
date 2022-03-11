@@ -1,5 +1,5 @@
 ## Welcome to my wiki 🤓 
-
+![](https://raw.githubusercontent.com/kiara1404/css-to-the-rescue-2122/main/wiki/final-screencap.gif)
 ### 📚 Inhoudsopgave 
 
 #### [Week 1](https://github.com/kiara1404/css-to-the-rescue-2122/wiki/Week-1)  
